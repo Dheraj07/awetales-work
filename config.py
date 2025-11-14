@@ -1,0 +1,3 @@
+HF_TOKEN = "YOUR_HF_TOKEN_HERE"
+WHISPER_MODEL = "base"
+DEVICE = "cuda"

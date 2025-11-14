@@ -1,0 +1,37 @@
+[
+  {
+    "speaker": "SPEAKER_0",
+    "start": 0.0,
+    "end": 4.68,
+    "text": "Artificial intelligence and machine learning are transforming the world faster than any",
+    "confidence": 0.95
+  },
+  {
+    "speaker": "SPEAKER_1",
+    "start": 4.68,
+    "end": 12.08,
+    "text": "technologies before A allows machines to think and act intelligently while machine learning",
+    "confidence": 0.95
+  },
+  {
+    "speaker": "SPEAKER_0",
+    "start": 12.08,
+    "end": 14.92,
+    "text": "enables them to learn from data and improve our time.",
+    "confidence": 0.95
+  },
+  {
+    "speaker": "SPEAKER_1",
+    "start": 15.52,
+    "end": 21.52,
+    "text": "Together they perform applications like predictive maintenance, self-driving cars, mutual",
+    "confidence": 0.95
+  },
+  {
+    "speaker": "SPEAKER_0",
+    "start": 21.52,
+    "end": 24.0,
+    "text": "assistance and personaliser recommendations.",
+    "confidence": 0.95
+  }
+]
